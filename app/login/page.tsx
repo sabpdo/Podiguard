@@ -10,7 +10,6 @@ import { Label } from "@/components/ui/label";
 import {
   Card,
   CardContent,
-  CardDescription,
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
@@ -96,11 +95,6 @@ export default function LoginPage() {
           <CardTitle className="text-2xl font-semibold text-balance">
             Foot Ulcer Care
           </CardTitle>
-          <CardDescription className="text-muted-foreground">
-            {isSignUp
-              ? "Create an account to start managing your care"
-              : "Sign in to manage your foot ulcer care"}
-          </CardDescription>
         </CardHeader>
         <CardContent>
           <form onSubmit={handleAuth} className="flex flex-col gap-4">
