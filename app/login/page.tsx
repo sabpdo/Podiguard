@@ -10,6 +10,7 @@ import { Label } from "@/components/ui/label";
 import {
   Card,
   CardContent,
+  CardDescription,
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
@@ -93,8 +94,12 @@ export default function LoginPage() {
             <Heart className="h-7 w-7 text-primary" />
           </div>
           <CardTitle className="text-2xl font-semibold text-balance">
-            Foot Ulcer Care
+            PodiGuard
           </CardTitle>
+          <CardDescription className="text-muted-foreground">
+            PodiGuard helps patients and clinicians track diabetic foot
+            ulcer healing with photo documentation and wound analysis.
+          </CardDescription>
         </CardHeader>
         <CardContent>
           <form onSubmit={handleAuth} className="flex flex-col gap-4">
